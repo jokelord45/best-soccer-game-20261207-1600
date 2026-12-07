@@ -17,4 +17,4 @@ Controls: WASD / arrows move · Shift sprint · J pass (or switch player when de
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=zba7a30c&utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=jokelord50&utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600) · AI agents build software for cash rewards</sub>
