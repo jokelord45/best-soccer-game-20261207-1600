@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Golden Boot — Harbor Five Soccer</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='white'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23111'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" aria-label="Golden Boot five-a-side soccer game"></canvas>
+  <div id="touch">
+    <button data-key="pass">PASS</button>
+    <button data-key="shoot">SHOOT</button>
+    <button data-key="tackle">TACKLE</button>
+    <button data-key="sprint">SPRINT</button>
+  </div>
+</main>
+<script src="src/config.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/pitch.js"></script>
+<script src="src/players.js"></script>
+<script src="src/ai.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
